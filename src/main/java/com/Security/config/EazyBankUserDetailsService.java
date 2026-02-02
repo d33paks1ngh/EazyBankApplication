@@ -1,4 +1,4 @@
-package com.Security;
+package com.Security.config;
 
 import com.Security.model.Customer;
 import com.Security.repository.CustomerRepository;
